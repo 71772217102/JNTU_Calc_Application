@@ -1,0 +1,14 @@
+# Eclipse metadata
+.metadata/
+.classpath
+.project
+.settings/
+
+# Build / runtime
+target/
+build/
+
+# Tomcat
+logs/
+temp/
+*.war
